@@ -1,0 +1,22 @@
+# virtual environment
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# datasets (originais e reduzidos)
+data/raw/
+data/processed/
+
+# modelos gerados automaticamente
+model/
+
+# logs (se vier a usar futuramente)
+logs/
+*.log
+
+# arquivos temporários do VSCode / Jupyter
+.ipynb_checkpoints/
+.vscode/
+*.DS_Store
